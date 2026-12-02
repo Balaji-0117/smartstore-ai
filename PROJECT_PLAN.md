@@ -15,12 +15,13 @@ and understand business performance.
 3. Demand forecasting engine.
 4. Forecast-based replenishment integration.
 5. Milestone 5.1: LangChain + Groq setup (Groq connection verified, LangChain dependencies installed, `.env` environment variables configured).
-
-### In Progress
-- Milestone 5.2: Inventory Management Agent (`tools/inventory_agent_tools.py`, `agents/inventory_agent.py`, `test_inventory_agent.py` created; offline tool wrappers verified, pending independent end-to-end agent verification before marking complete per Rule 9).
+6. Milestone 5.2: Inventory Management Agent (`tools/inventory_agent_tools.py`, `agents/inventory_agent.py`, verified via REST API & live Groq tool execution).
+7. Milestone 5.3: Demand Forecasting Agent (`tools/forecasting_agent_tools.py`, `agents/forecasting_agent.py`, verified via REST API & live Groq tool execution).
+8. FastAPI integration layer (`api/`) connecting SQLite, business tools, and both LangChain + Groq agents.
+9. React + Vite + TypeScript + Tailwind frontend (`frontend/`) with Overview, Products, Inventory, Demand Forecasting, AI Agents Architecture, Reports, Settings, animations, and desktop custom cursor.
 
 ### Current Phase
-Phase 2: Build and independently verify AI agents using LangChain and Groq (currently on Milestone 5.2 – Inventory Management Agent; Milestone 5.3 – Demand Forecasting Agent is next after Milestone 5.2 tests pass).
+Phase 3: Implement remaining domain agents (Procurement Agent, Business Analytics Agent, Customer Insights Agent) and central LangGraph supervisor orchestration.
 
 ## Planned Agents
 
